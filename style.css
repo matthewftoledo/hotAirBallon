@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(to top, #87ceeb, #e0f7fa);
+    overflow: hidden;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+}
+
+.ballon {
+    position: absolute;
+    bottom: 60px;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: float 10s linear infinite;
+}
+
+.ballon .circle {
+    width: 100px;
+    height: 120px;
+    background: radial-gradient(circle at 30% 30%, #ff5f6d, #ffc371);
+    border-radius: 50% 50% 45% 45%;
+    margin: 0 auto;
+}
+
+.ballon .basket {
+    width: 40px;
+    height: 30px;
+    background: #5d4037;
+    margin: 10px auto 0;
+    border-radius: 0 0 5px 5px;
+    position: relative;
+}
+
+.ballon .rope {
+    position: absolute;
+    width: 2px;
+    height: 15px;
+    background: #333;
+    top: -15px;
+}
+
+.rope.left { left: 10px; }
+.rope.right { right: 10px; }
+
+@keyframes float {
+    0% { bottom: 60px; }
+    50% { bottom: 60px; }
+    100% { bottom: 110px; }
+}
